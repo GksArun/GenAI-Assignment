@@ -4,10 +4,6 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-LANGSMITH_TRACING = "true"
-LANGSMITH_API_KEY = "Test"
-LANGSMITH_PROJECT = "Gks Tracing Project"
-
 api_key = os.environ.get("OPENAI_API_KEY")
 if not api_key:
     raise RuntimeError("OPENAI_API_KEY was not loaded")
